@@ -1,0 +1,61 @@
+/* Body styling with gradient background and centered content */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5); /* gradient background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    flex-direction: column;
+}
+
+/* Heading style */
+h1 {
+    color: #333;
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Label styling */
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+}
+
+/* Input field styling */
+input[type="number"] {
+    padding: 10px;
+    margin-top: 5px;
+    width: 250px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* Button styling */
+button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+    width: 270px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Result paragraph styling */
+#result {
+    margin-top: 25px;
+    font-weight: bold;
+    font-size: 18px;
+    color: #333;
+}
